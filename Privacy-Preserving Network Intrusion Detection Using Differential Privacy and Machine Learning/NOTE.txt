@@ -1,0 +1,24 @@
+Project Files Overview
+----------------------
+
+This repository contains baseline machine learning models trained/evaluated on the UNSW-NB15 dataset.
+
+Code Files
+- DT_Code.py : Decision Tree model training and evaluation script.
+- GNB_Code.py: Gaussian Naive Bayes model training and evaluation script.
+- LR_Code.py : Logistic Regression model training and evaluation script.
+
+Dataset Files
+- UNSW_NB15_training-set.csv : Training dataset.
+- UNSW_NB15_testing-set.csv  : Test dataset.
+
+Usage
+1) Install dependencies (e.g., numpy, pandas, scikit-learn).
+2) Run any model script:
+   python DT_Code.py
+   python GNB_Code.py
+   python LR_Code.py
+
+Each script loads the dataset, trains the corresponding model, and prints evaluation results.
+
+Note: If file paths differ on your machine, update the dataset path variables inside the scripts.
